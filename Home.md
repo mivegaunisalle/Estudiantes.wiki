@@ -1,1 +1,5 @@
-Welcome to the Estudiantes wiki!
+- Equipo de trabajo
+
+- Reportes
+
+- Documentos
