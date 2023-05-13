@@ -2,4 +2,4 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|Consultar el listado de estudiantes por curso                   |**COMO** usuario<br/> **QUIERO** que al ingresar a la opción actores pueda visualizar el listado de actores <br /> **PARA** poder navegar sobre los actores, filtrar y visualizar su información|
+|Consultar el listado de estudiantes por curso                   | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
