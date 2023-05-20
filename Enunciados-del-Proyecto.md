@@ -4,6 +4,11 @@
 |-------------------------|-------------------------------|
 |Consultar el listado de estudiantes por curso                   | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
 
+# Resultado
+
+![image](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/c1b41830-33eb-4b44-aaca-e442acd1c6e7)
+
+
 # Segundo enunciado
 
 |Titulo          |Descripción                        |
